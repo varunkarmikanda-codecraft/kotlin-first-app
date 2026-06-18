@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="image">Image</string>
+    <string name="welcome_to_your_journey">Welcome to your journey</string>
+    <string name="description">Experience the beauty of nature through our minimalist lens. Let\'s get you set up in just a few steps.</string>
+    <string name="next_btn_text">Next</string>
+    <string name="previous_btn_text">Previous</string>
+    <string name="login_btn_text">Login</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="email_hint">Enter your email</string>
+</resources>
