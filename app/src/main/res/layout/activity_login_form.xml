@@ -5,42 +5,145 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#EDEEEA"
     tools:context=".LoginForm">
 
     <RelativeLayout
+        android:id="@+id/card_login"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="28dp"
+        android:background="@drawable/bg_card"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
 
-        <EditText
-            android:id="@+id/et_email"
-            android:layout_width="match_parent"
-            android:layout_height="@dimen/dp_60"
-            android:autofillHints="emailAddress"
-            android:inputType="textEmailAddress"
-            android:hint="@string/email_hint"
-            android:layout_marginTop="@dimen/dp_200"
-            android:layout_marginHorizontal="@dimen/dp_30"
-            />
+        <TextView
+            android:id="@+id/tv_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="12dp"
+            android:letterSpacing="0.25"
+            android:text="@string/email_address"
+            android:textSize="12sp"
 
-        <EditText
-            android:id="@+id/et_password"
-            android:layout_width="match_parent"
-            android:layout_height="@dimen/dp_60"
-            android:layout_marginTop="@dimen/dp_50"
-            android:layout_marginBottom="@dimen/dp_100"
-            android:autofillHints="password"
-            android:inputType="textPassword"
-            android:layout_marginHorizontal="@dimen/dp_30"
-            android:hint="@string/password_hint"
-            android:layout_below="@+id/et_email"
-            />
+            android:textStyle="bold" />
 
-        <Button
+        <RelativeLayout
+            android:id="@+id/ly_email"
             android:layout_width="match_parent"
-            android:layout_height="@dimen/dp_70"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tv_email"
+            android:layout_marginHorizontal="24dp"
+            android:background="@drawable/bg_input_field">
+
+            <ImageView
+                android:id="@+id/ivEmailIcon"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="16dp"
+                android:src="@drawable/ic_mail"
+                app:tint="#737972" />
+
+            <EditText
+                android:id="@+id/et_email"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_60"
+                android:layout_marginStart="42dp"
+                android:layout_marginEnd="16dp"
+                android:background="@null"
+                android:autofillHints="emailAddress"
+                android:hint="@string/email_hint"
+                android:inputType="textEmailAddress" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/ly_password_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/ly_email">
+
+            <TextView
+                android:id="@+id/tv_password"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="12dp"
+                android:letterSpacing="0.25"
+                android:text="@string/password"
+                android:textSize="12sp"
+
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_forgot_password"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="12dp"
+                android:letterSpacing="0.25"
+                android:text="@string/forgot_password"
+                android:textSize="12sp"
+
+                android:textStyle="bold" />
+
+
+        </RelativeLayout>
+
+
+
+        <RelativeLayout
+            android:id="@+id/ly_password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/ly_password_title"
+            android:layout_marginHorizontal="24dp"
+            android:background="@drawable/bg_input_field">
+
+            <ImageView
+                android:id="@+id/ivLockIcon"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="16dp"
+                android:src="@drawable/ic_lock"
+                app:tint="#737972" />
+
+            <EditText
+                android:id="@+id/et_password"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/dp_60"
+                android:layout_marginStart="42dp"
+                android:layout_marginEnd="16dp"
+                android:background="@null"
+                android:layout_marginHorizontal="24dp"
+                android:hint="@string/password_hint"
+                android:inputType="textPassword" />
+        </RelativeLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_login"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_margin="24dp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:background="@drawable/bg_button_primary"
             android:text="@string/login_btn_text"
-            android:layout_below="@+id/et_password"
+            android:layout_below="@+id/ly_password"
             android:layout_marginHorizontal="@dimen/dp_70"/>
+
+
+
+
 
     </RelativeLayout>
 

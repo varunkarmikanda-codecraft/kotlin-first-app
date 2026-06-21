@@ -25,9 +25,9 @@ class MainActivity : AppCompatActivity() {
 
     private var currentIndex = 0
 
-    lateinit var image: ImageView
-    lateinit var btnPrevious: AppCompatButton
-    lateinit var btnNext: AppCompatButton
+    private lateinit var image: ImageView
+    private lateinit var btnPrevious: AppCompatButton
+    private lateinit var btnNext: AppCompatButton
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
